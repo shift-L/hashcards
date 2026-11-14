@@ -1,10 +1,10 @@
 .card-page h1 {
-    font-size: 28px;
+    font-size: calc(28 * var(--fs));
     margin-bottom: 16px;
 }
 
 .card-page h2 {
-    font-size: 22px;
+    font-size: calc(22 * var(--fs));
     margin: 24px 0 8px;
 }
 
@@ -59,7 +59,7 @@ table.history td {
 
 .hash-cell {
     font-family: var(--font-mono);
-    font-size: 15px;
+    font-size: calc(15 * var(--fs));
 }
 
 .empty {
@@ -85,7 +85,7 @@ table.history td.cell-grade {
     display: inline-block;
     padding: 2px 8px;
     border-radius: 3px;
-    font-size: 12px;
+    font-size: calc(12 * var(--fs));
     font-weight: 600;
     color: white;
 }

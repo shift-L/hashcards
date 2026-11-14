@@ -4,7 +4,7 @@
     }
 
     .summary {
-        font-size: 24px;
+        font-size: calc(24 * var(--fs));
         margin-bottom: 48px;
     }
 
@@ -58,7 +58,7 @@
 
         th.day-label {
             font-family: var(--font-sans);
-            font-size: 14px;
+            font-size: calc(14 * var(--fs));
             text-align: right;
             padding-right: 8px;
             white-space: nowrap;
@@ -96,7 +96,7 @@
             color: white;
             border: 1px solid #c82333;
             padding: 12px 24px;
-            font-size: 18px;
+            font-size: calc(18 * var(--fs));
             font-family: var(--font-sans);
             font-weight: 600;
             border-radius: 6px;
@@ -125,18 +125,18 @@
         padding: 24px;
 
         h1 {
-            font-size: 36px;
+            font-size: calc(36 * var(--fs));
             margin-bottom: 36px;
         }
 
         h2 {
-            font-size: 30px;
+            font-size: calc(30 * var(--fs));
             margin-top: 16px;
             margin-bottom: 16px;
         }
 
         .stats {
-            font-size: 16px;
+            font-size: calc(16 * var(--fs));
         }
 
         .val {
@@ -151,18 +151,18 @@
         padding: 48px;
 
         h1 {
-            font-size: 48px;
+            font-size: calc(48 * var(--fs));
             margin-bottom: 48px;
         }
 
         h2 {
-            font-size: 36px;
+            font-size: calc(36 * var(--fs));
             margin-top: 24px;
             margin-bottom: 24px;
         }
 
         .stats {
-            font-size: 22px;
+            font-size: calc(22 * var(--fs));
         }
 
         .val {

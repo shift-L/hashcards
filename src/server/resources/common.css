@@ -18,9 +18,12 @@
         "TeX Gyre Heros", system-ui, -apple-system, "Helvetica Neue", sans-serif;
     --font-ui: "U001", system-ui, -apple-system, "Helvetica Neue", sans-serif;
     --font-mono: "Menlo", "Monaco", "Courier New", monospace;
+    --font-size-scale: 0.85;
+    --fs: calc(1px * var(--font-size-scale));
 }
 
 body {
+    font-size: calc(16px * var(--font-size-scale));
     font-family: var(--font-serif);
 }
 

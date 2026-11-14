@@ -24,7 +24,7 @@ tr.group-row td {
 
 .stat-cell {
     text-align: right;
-    font-size: 14px;
+    font-size: calc(14 * var(--fs));
 }
 
 .zero {

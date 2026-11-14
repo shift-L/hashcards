@@ -1,5 +1,5 @@
 .deck-page h1 {
-    font-size: 36px;
+    font-size: calc(36 * var(--fs));
     margin-bottom: 16px;
 }
 
