@@ -2,6 +2,10 @@
     <unreleased>
         <added>
             <change author="joekemp">
+                Keep the drill server alive even when no cards are due, so it
+                can be deployed as a persistent service without restart loops.
+            </change>
+            <change author="joekemp">
                 Add optional extra explanations, written with the `E:` tag and
                 revealed on demand behind an Explain button during drilling.
                 Extras are excluded from the card hash, so editing an

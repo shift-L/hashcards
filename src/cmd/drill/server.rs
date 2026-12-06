@@ -133,7 +133,6 @@ pub async fn start_server(config: ServerConfig) -> Fallible<()> {
 
     if due_today.is_empty() {
         println!("No cards due today.");
-        return Ok(());
     }
 
     // Finally, shuffle the cards.

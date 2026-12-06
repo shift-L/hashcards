@@ -48,7 +48,9 @@ pub async fn get_handler(State(state): State<ServerState>) -> (StatusCode, Html<
 
 async fn inner(state: ServerState) -> Fallible<Markup> {
     let mutable = state.mutable.lock().unwrap();
-    let (body, stylesheet) = if mutable.finished_at.is_some() {
+    let (body, stylesheet) = if mutable.cards.is_empty() {
+        (render_idle_page(&state, &mutable)?, "/finished.css")
+    } else if mutable.finished_at.is_some() {
         (render_completion_page(&state, &mutable)?, "/finished.css")
     } else {
         (render_session_page(&state, &mutable)?, "/drill.css")
@@ -272,6 +274,20 @@ fn render_completion_page(state: &ServerState, mutable: &MutableState) -> Fallib
                     input #shutdown .shutdown-button type="submit" name="action" value="Shutdown" title="Shut down the server";
                 }
             }
+        }
+    };
+    Ok(html)
+}
+
+fn render_idle_page(state: &ServerState, mutable: &MutableState) -> Fallible<Markup> {
+    let today = state.session_started_at.date();
+    let heatmap = render_heatmap(&mutable.db, today)?;
+    let html = html! {
+        div.finished {
+            h1 { "No cards due today" }
+            p { "Nothing to review right now -- check back later!" }
+            h2 { "Last 12 Weeks" }
+            (heatmap)
         }
     };
     Ok(html)
